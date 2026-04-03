@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="title" content="Core-Agnostic Compliance Perception for Rigid-Deformable Coupled Objects using Vision-Based Tactile Sensing">
+  <meta name="description" content="We propose a FEM-guided framework for estimating the elastic modulus of deformable envelopes in rigid-deformable coupled objects integrating vision-based tactile sensing.">
+  <meta name="keywords" content="vision-based tactile sensing, compliance perception, rigid-deformable coupled objects, finite element modeling, tactile sensing, fruit assessment">
+  <meta name="author" content="Can Zhao, Yanghui Ding, Haonan Zhao, Yebao Hu, Daolin Ma">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Shanghai Jiao Tong University">
+  <meta property="og:title" content="Core-Agnostic Compliance Perception for Rigid-Deformable Coupled Objects using Vision-Based Tactile Sensing">
+  <meta property="og:description" content="We propose a FEM-guided framework for estimating the elastic modulus of deformable envelopes in rigid-deformable coupled objects integrating vision-based tactile sensing.">
+  <meta property="og:url" content="https://freshgooseberry.github.io/core-agnostic-compliance-perception/">
+  <meta property="og:image" content="https://freshgooseberry.github.io/core-agnostic-compliance-perception/static/images/pipeline.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Core-Agnostic Compliance Perception research preview">
+  <meta property="article:published_time" content="2026-01-01T00:00:00.000Z">
+  <meta property="article:author" content="Can Zhao">
+  <meta property="article:section" content="Research">
+  <meta property="article:tag" content="Vision-based tactile sensing">
+  <meta property="article:tag" content="Compliance perception">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Core-Agnostic Compliance Perception for Rigid-Deformable Coupled Objects using Vision-Based Tactile Sensing">
+  <meta name="twitter:description" content="We propose a FEM-guided framework for estimating the elastic modulus of deformable envelopes in rigid-deformable coupled objects integrating vision-based tactile sensing.">
+  <meta name="twitter:image" content="https://freshgooseberry.github.io/core-agnostic-compliance-perception/static/images/pipeline.png">
+  <meta name="twitter:image:alt" content="Core-Agnostic Compliance Perception research preview">
+
+  <meta name="citation_title" content="Core-Agnostic Compliance Perception for Rigid-Deformable Coupled Objects using Vision-Based Tactile Sensing">
+  <meta name="citation_author" content="Zhao, Can">
+  <meta name="citation_author" content="Ding, Yanghui">
+  <meta name="citation_author" content="Zhao, Haonan">
+  <meta name="citation_author" content="Hu, Yebao">
+  <meta name="citation_author" content="Ma, Daolin">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="Manuscript">
+
+  <meta name="theme-color" content="#2563eb">
+  <meta name="msapplication-TileColor" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://documentcloud.adobe.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+  <title>Core-Agnostic Compliance Perception for Rigid-Deformable Coupled Objects using Vision-Based Tactile Sensing | Academic Research</title>
+  <link rel="canonical" href="https://freshgooseberry.github.io/core-agnostic-compliance-perception/">
+
+  <link rel="icon" type="image/png" href="static/images/pipeline.png">
+  <link rel="apple-touch-icon" href="static/images/pipeline.png">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Core-Agnostic Compliance Perception for Rigid-Deformable Coupled Objects using Vision-Based Tactile Sensing",
+    "description": "We propose a FEM-guided framework for estimating the elastic modulus of deformable envelopes in rigid-deformable coupled objects integrating vision-based tactile sensing.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Can Zhao",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "School of Ocean & Civil Engineering, Shanghai Jiao Tong University, Shanghai 200240, China"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Yanghui Ding",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "School of Ocean & Civil Engineering, Shanghai Jiao Tong University, Shanghai 200240, China"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Haonan Zhao",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "School of Ocean & Civil Engineering, Shanghai Jiao Tong University, Shanghai 200240, China"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Yebao Hu",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "School of Ocean & Civil Engineering, Shanghai Jiao Tong University, Shanghai 200240, China"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Daolin Ma",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "School of Ocean & Civil Engineering, Shanghai Jiao Tong University, Shanghai 200240, China"
+        }
+      }
+    ],
+    "datePublished": "2026-01-01",
+    "publisher": {
+      "@type": "Organization",
+      "name": "School of Ocean & Civil Engineering, Shanghai Jiao Tong University"
+    },
+    "url": "https://freshgooseberry.github.io/core-agnostic-compliance-perception/",
+    "image": "https://freshgooseberry.github.io/core-agnostic-compliance-perception/static/images/pipeline.png",
+    "keywords": ["vision-based tactile sensing", "compliance perception", "rigid-deformable coupled objects", "finite element modeling", "tactile sensing"],
+    "abstract": "The proposed method achieves accurate (relative error 3.5%), core-agnostic modulus estimation from a single tactile observation. It is robust to variations in contact conditions and internal core configurations, and generalizes well from controlled specimens to fruit maturity assessment.",
+    "citation": "Zhao, Ding, Zhao, Hu, and Ma. Core-Agnostic Compliance Perception for Rigid-Deformable Coupled Objects using Vision-Based Tactile Sensing. Manuscript, 2026.",
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "mainEntity": {
+      "@type": "WebPage",
+      "@id": "https://freshgooseberry.github.io/core-agnostic-compliance-perception/"
+    },
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "Compliance perception"
+      },
+      {
+        "@type": "Thing",
+        "name": "Vision-based tactile sensing"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "School of Ocean & Civil Engineering, Shanghai Jiao Tong University",
+    "url": "https://freshgooseberry.github.io/core-agnostic-compliance-perception/",
+    "logo": "https://freshgooseberry.github.io/core-agnostic-compliance-perception/static/images/pipeline.png"
+  }
+  </script>
+</head>
+<body>
+
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <div class="more-works-container">
+    <button class="more-works-btn" onclick="toggleMoreWorks()" title="Open page guide">
+      <i class="fas fa-compass"></i>
+      Page Guide
+      <i class="fas fa-chevron-down dropdown-arrow"></i>
+    </button>
+    <div class="more-works-dropdown" id="moreWorksDropdown">
+      <div class="dropdown-header">
+        <h4>Navigate This Page</h4>
+        <button class="close-btn" onclick="toggleMoreWorks()" aria-label="Close page guide">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="works-list">
+        <a href="#problem" class="work-item">
+          <div class="work-info">
+            <h5>Problem Statement</h5>
+            <p>Poster-grounded challenge framing, tactile ambiguity, and the target modulus-estimation goal.</p>
+            <span class="work-venue">Section jump</span>
+          </div>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#method" class="work-item">
+          <div class="work-info">
+            <h5>Method</h5>
+            <p>Pipeline, problem formulation, data acquisition, and energy-based estimation logic.</p>
+            <span class="work-venue">Section jump</span>
+          </div>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#simulation" class="work-item">
+          <div class="work-info">
+            <h5>Simulation Evaluation</h5>
+            <p>Simulation setup, core geometry robustness, target-modulus performance, and distributed-contact benefits.</p>
+            <span class="work-venue">Section jump</span>
+          </div>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#pdms" class="work-item">
+          <div class="work-info">
+            <h5>PDMS Specimens</h5>
+            <p>Standalone silicone validation block with the local video placed before the result figure.</p>
+            <span class="work-venue">Section jump</span>
+          </div>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#fruit" class="work-item">
+          <div class="work-info">
+            <h5>Fruit Maturity</h5>
+            <p>Separate fruit block with reconstruction pipeline above the video/result pair.</p>
+            <span class="work-venue">Section jump</span>
+          </div>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#result" class="work-item">
+          <div class="work-info">
+            <h5>Result</h5>
+            <p>Only the poster-grounded takeaways, without added summary prose.</p>
+            <span class="work-venue">Section jump</span>
+          </div>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#paper-status" class="work-item">
+          <div class="work-info">
+            <h5>arXiv Status</h5>
+            <p>Current publication status for the public preprint link.</p>
+            <span class="work-venue">Section jump</span>
+          </div>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="hero publication-header">
+      <div class="hero-body">
+        <div class="container poster-shell">
+          <div class="columns is-centered">
+            <div class="column has-text-centered">
+              <h1 class="title is-1 publication-title">Core-Agnostic Compliance Perception for Rigid-Deformable Coupled Objects using Vision-Based Tactile Sensing</h1>
+              <div class="is-size-5 publication-authors">
+                <span class="author-block">Can Zhao,</span>
+                <span class="author-block">Yanghui Ding,</span>
+                <span class="author-block">Haonan Zhao,</span>
+                <span class="author-block">Yebao Hu,</span>
+                <span class="author-block">Daolin Ma</span>
+              </div>
+              <div class="is-size-5 publication-authors">
+                <span class="author-block">School of Ocean &amp; Civil Engineering, Shanghai Jiao Tong University, Shanghai 200240, China</span>
+              </div>
+              <p class="subtitle is-5 has-text-centered poster-subtitle">
+                We propose a FEM-guided framework for estimating the elastic modulus of deformable envelopes in rigid-deformable coupled objects integrating vision-based tactile sensing.
+              </p>
+              <div class="column has-text-centered">
+                <div class="publication-links">
+                  <span class="link-block">
+                    <a href="#paper-status" class="external-link button is-normal is-rounded pending-link">
+                      <span class="icon">
+                        <i class="ai ai-arxiv"></i>
+                      </span>
+                      <span>arXiv Status</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="#problem" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-circle-exclamation"></i>
+                      </span>
+                      <span>Problem</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="#method" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-diagram-project"></i>
+                      </span>
+                      <span>Method</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="#simulation" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-wave-square"></i>
+                      </span>
+                      <span>Simulation</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="#experiments" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-chart-line"></i>
+                      </span>
+                      <span>Experiments</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="#result" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-square-poll-vertical"></i>
+                      </span>
+                      <span>Result</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a href="#citation" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-quote-right"></i>
+                      </span>
+                      <span>BibTeX</span>
+                    </a>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero is-small is-light poster-zone" id="problem">
+      <div class="hero-body">
+        <div class="container poster-shell">
+          <h2 class="title is-3">Problem Statement</h2>
+          <div class="poster-focus">
+            <p class="poster-kicker">Challenge</p>
+            <p class="poster-statement">Deformable bodies enclosing rigid cores are ubiquitous in natural and engineered systems.</p>
+            <p class="poster-statement">Our goal is to estimate the <strong>elastic modulus</strong> of the <strong>deformable envelope</strong> from <strong>tactile interaction</strong>, without being confounded by internal rigid cores.</p>
+          </div>
+          <figure class="paper-figure poster-media poster-media--center poster-media--problem">
+            <img src="static/images/problem_formulation.png" alt="Problem formulation for rigid-deformable coupled objects with deformable envelope and rigid core" loading="lazy">
+          </figure>
+          <div class="poster-note-grid">
+            <div class="poster-note">
+              <p class="poster-note__label">Sensing</p>
+              <p>Point-wise probing is fragile and easily biased by heterogeneous internal structure.</p>
+            </div>
+            <div class="poster-note">
+              <p class="poster-note__label">Algorithm</p>
+              <p>Analytical models and learning methods are difficult to separate envelope compliance from the influence of the internal rigid core.</p>
+            </div>
+          </div>
+          <div class="poster-chip-row">
+            <span class="poster-chip">Distributed tactile sensing</span>
+            <span class="poster-chip">FEM-based elastic modulus estimation method</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero is-small poster-zone" id="method">
+      <div class="hero-body">
+        <div class="container poster-shell">
+          <h2 class="title is-3">Method</h2>
+          <div class="poster-chip-row poster-chip-row--wide">
+            <span class="poster-chip">Formulation: Inverse Continuum Mechanics Problem</span>
+            <span class="poster-chip">VBTS Data Acquisition</span>
+            <span class="poster-chip">Energy-Based Elastic Modulus Estimation</span>
+          </div>
+          <figure class="paper-figure poster-media poster-media--wide">
+            <img src="static/images/pipeline.png" alt="Poster method pipeline with FEM-guided model, VBTS data acquisition, and elastic modulus estimation" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero is-small is-light poster-zone" id="simulation">
+      <div class="hero-body">
+        <div class="container poster-shell">
+          <h2 class="title is-3">Simulation Evaluation</h2>
+          <div class="poster-chip-row poster-chip-row--wide">
+            <span class="poster-chip">Simulation Setup</span>
+            <span class="poster-chip">Core geometry Robustness</span>
+            <span class="poster-chip">Performance across the Target Modulus Range</span>
+            <span class="poster-chip">Why Distributed Contact Helps</span>
+          </div>
+          <figure class="paper-figure poster-media poster-media--wide">
+            <img src="static/images/simulation_result.png" alt="Simulation evaluation with core geometry robustness and target modulus performance" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero is-small poster-zone" id="experiments">
+      <div class="hero-body">
+        <div class="container poster-shell">
+          <h2 class="title is-3">Real-world Experiments</h2>
+
+          <article class="experiment-stack" id="pdms">
+            <header class="experiment-stack__header">
+              <h3 class="title is-4">Real-World Validation on PDMS Specimens</h3>
+            </header>
+            <div class="experiment-banner">
+              <p>Estimated moduli agreed with the Shore-based reference (0.0457 MPa), with an overall relative error of <strong>3.5%</strong>.</p>
+            </div>
+            <div class="experiment-stack__grid">
+              <div class="poster-media-frame">
+                <video poster="static/images/gel_video_poster.png" id="gel-demo" controls muted loop preload="metadata" playsinline>
+                  <source src="static/videos/gel-label-web.mp4" type="video/mp4">
+                </video>
+              </div>
+              <figure class="paper-figure poster-media-frame poster-media-frame--figure">
+                <img src="static/images/gel_result.png" alt="Real-world validation on PDMS specimens under pressing and grasping contacts" loading="lazy">
+              </figure>
+            </div>
+          </article>
+
+          <article class="experiment-stack experiment-stack--fruit" id="fruit">
+            <header class="experiment-stack__header">
+              <h3 class="title is-4">Application to Fruit Maturity Perception</h3>
+            </header>
+            <figure class="paper-figure poster-media poster-media--wide experiment-pipeline">
+              <img src="static/images/fruit_pipeline.png" alt="Fruit reconstruction, core shape measurement, and mesh generation pipeline" loading="lazy">
+            </figure>
+            <div class="experiment-stack__grid">
+              <div class="poster-media-frame">
+                <video poster="static/images/fruit_video_poster.png" id="fruit-demo" controls muted loop preload="metadata" playsinline>
+                  <source src="static/videos/fruit-label-web.mp4" type="video/mp4">
+                </video>
+              </div>
+              <figure class="paper-figure poster-media-frame poster-media-frame--figure">
+                <img src="static/images/fruit_result.png" alt="Fruit maturity perception results with estimated and calibrated modulus" loading="lazy">
+              </figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero is-small is-light poster-zone" id="result">
+      <div class="hero-body">
+        <div class="container poster-shell">
+          <h2 class="title is-3">Result</h2>
+          <div class="poster-result-card">
+            <p>The proposed method achieves accurate (relative error <strong>3.5%</strong>), core-agnostic modulus estimation from a single tactile observation. It is robust to variations in contact conditions and internal core configurations, and generalizes well from controlled specimens to fruit maturity assessment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero is-small is-light" id="paper-status">
+      <div class="hero-body">
+        <div class="container poster-shell">
+          <h2 class="title is-3">arXiv Status</h2>
+          <div class="columns is-centered has-text-centered">
+            <div class="column is-four-fifths">
+              <div class="box status-card">
+                <p class="status-eyebrow">Public Preprint</p>
+                <h3 class="title is-4">The arXiv version has not been released yet.</h3>
+                <p>
+                  This page currently follows the poster structure with local videos and poster-grounded result figures. The arXiv button will be updated once the public preprint is available.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="citation">
+      <div class="container is-max-desktop content">
+        <div class="bibtex-header">
+          <h2 class="title">BibTeX</h2>
+          <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+            <i class="fas fa-copy"></i>
+            <span class="copy-text">Copy</span>
+          </button>
+        </div>
+        <pre id="bibtex-code"><code>@misc{zhao2026coreagnostic,
+  title={Core-Agnostic Compliance Perception for Rigid-Deformable Coupled Objects using Vision-Based Tactile Sensing},
+  author={Can Zhao and Yanghui Ding and Haonan Zhao and Yebao Hu and Daolin Ma},
+  year={2026},
+  note={Manuscript, School of Ocean &amp; Civil Engineering, Shanghai Jiao Tong University; arXiv version forthcoming}
+}</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content footer-meta">
+            <p>
+              <strong>Funding.</strong> This work was supported in part by the National Natural Science Foundation of China (NSFC) under Grants No. 12522202, No. 12272220 and No. 124B1038, and in part by Xense Robotics.
+            </p>
+            <p>
+              <strong>Contact.</strong> Corresponding author: <a href="mailto:daolinma@sjtu.edu.cn">Daolin Ma</a>.
+            </p>
+            <p>
+              This page adapts the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>, which was originally adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page. The local delivery keeps the upstream shell while presenting manuscript-safe figures, local video media, and the current arXiv publication status for this paper page.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

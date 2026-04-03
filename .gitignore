@@ -1,0 +1,22 @@
+# tmp dir
+.*/
+
+# tmp files
+.*
+
+!.gitignore
+!.github/
+!.github/**
+
+# ignore reference folder
+reference/
+
+# keep only web-ready assets in the public repo
+videos/
+origin_files/
+.workflow/
+.template-*/
+.tmp_poster_media/
+
+
+
