@@ -229,22 +229,6 @@
           </div>
           <i class="fas fa-arrow-right"></i>
         </a>
-        <a href="#result" class="work-item">
-          <div class="work-info">
-            <h5>Result</h5>
-            <p>Only the poster-grounded takeaways, without added summary prose.</p>
-            <span class="work-venue">Section jump</span>
-          </div>
-          <i class="fas fa-arrow-right"></i>
-        </a>
-        <a href="#paper-status" class="work-item">
-          <div class="work-info">
-            <h5>arXiv Status</h5>
-            <p>Current publication status for the public preprint link.</p>
-            <span class="work-venue">Section jump</span>
-          </div>
-          <i class="fas fa-arrow-right"></i>
-        </a>
       </div>
     </div>
   </div>
@@ -272,59 +256,11 @@
               <div class="column has-text-centered">
                 <div class="publication-links">
                   <span class="link-block">
-                    <a href="#paper-status" class="external-link button is-normal is-rounded pending-link">
+                    <a href="static/pdfs/PI_RAL2025_ICRA_Poster.pdf" class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener">
                       <span class="icon">
-                        <i class="ai ai-arxiv"></i>
+                        <i class="fas fa-file-pdf"></i>
                       </span>
-                      <span>arXiv Status</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="#problem" class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-circle-exclamation"></i>
-                      </span>
-                      <span>Problem</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="#method" class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-diagram-project"></i>
-                      </span>
-                      <span>Method</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="#simulation" class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-wave-square"></i>
-                      </span>
-                      <span>Simulation</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="#experiments" class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-chart-line"></i>
-                      </span>
-                      <span>Experiments</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="#result" class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-square-poll-vertical"></i>
-                      </span>
-                      <span>Result</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="#citation" class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-quote-right"></i>
-                      </span>
-                      <span>BibTeX</span>
+                      <span>paper</span>
                     </a>
                   </span>
                 </div>
@@ -444,53 +380,6 @@
       </div>
     </section>
 
-    <section class="hero is-small is-light poster-zone" id="result">
-      <div class="hero-body">
-        <div class="container poster-shell">
-          <h2 class="title is-3">Result</h2>
-          <div class="poster-result-card">
-            <p>The proposed method achieves accurate (relative error <strong>3.5%</strong>), core-agnostic modulus estimation from a single tactile observation. It is robust to variations in contact conditions and internal core configurations, and generalizes well from controlled specimens to fruit maturity assessment.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="hero is-small is-light" id="paper-status">
-      <div class="hero-body">
-        <div class="container poster-shell">
-          <h2 class="title is-3">arXiv Status</h2>
-          <div class="columns is-centered has-text-centered">
-            <div class="column is-four-fifths">
-              <div class="box status-card">
-                <p class="status-eyebrow">Public Preprint</p>
-                <h3 class="title is-4">The arXiv version has not been released yet.</h3>
-                <p>
-                  This page currently follows the poster structure with local videos and poster-grounded result figures. The arXiv button will be updated once the public preprint is available.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="citation">
-      <div class="container is-max-desktop content">
-        <div class="bibtex-header">
-          <h2 class="title">BibTeX</h2>
-          <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
-            <i class="fas fa-copy"></i>
-            <span class="copy-text">Copy</span>
-          </button>
-        </div>
-        <pre id="bibtex-code"><code>@misc{zhao2026coreagnostic,
-  title={Core-Agnostic Compliance Perception for Rigid-Deformable Coupled Objects using Vision-Based Tactile Sensing},
-  author={Can Zhao and Yanghui Ding and Haonan Zhao and Yebao Hu and Daolin Ma},
-  year={2026},
-  note={Manuscript, School of Ocean &amp; Civil Engineering, Shanghai Jiao Tong University; arXiv version forthcoming}
-}</code></pre>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
@@ -505,7 +394,7 @@
               <strong>Contact.</strong> Corresponding author: <a href="mailto:daolinma@sjtu.edu.cn">Daolin Ma</a>.
             </p>
             <p>
-              This page adapts the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>, which was originally adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page. The local delivery keeps the upstream shell while presenting manuscript-safe figures, local video media, and the current arXiv publication status for this paper page.
+              This page adapts the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>, which was originally adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page. The local delivery keeps the upstream shell while presenting manuscript-safe figures, local video media, and the local poster PDF for this paper page.
             </p>
           </div>
         </div>
